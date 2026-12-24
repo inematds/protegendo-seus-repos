@@ -22,6 +22,14 @@ A visão inteira, em texto corrido: [docs/VISAO.md](docs/VISAO.md).
 - **Teste a volta** com 3 repos antes de precisar dela.
 - **Migrar de vez** custa caro (links, Pages, CI, deploy). O que tira a dependência de verdade é um **domínio próprio** na frente das páginas.
 
+## Quanto custa
+
+O guia é gratuito e o básico funciona com programas livres e os planos grátis do GitHub e do GitLab, sem gastar IA. Você precisa ter um disco com espaço. Só paga se quiser alugar um servidor (VPS) para a cópia fora de casa ou um plano maior: confira o preço no site oficial.
+
+- **🧠 IA:** Nenhuma etapa usa IA. Você não precisa de assinatura de IA nem gasta limite de plano.
+- **⚙️ Programa, sem IA:** O git e a rotina diária rodam no seu computador: fazem o espelho, a foto do dia e a limpeza das fotos antigas. Não gastam IA.
+- **🔌 Serviço externo:** GitHub (lista e baixa os repos) e GitLab (recebe a cópia). O plano grátis dos dois atende, com limites de tamanho. A VPS é opcional e paga.
+
 ## O processo, do início ao fim
 
 | # | Passo | Comando principal | Quem faz |

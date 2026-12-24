@@ -22,6 +22,14 @@ The full overview, in continuous prose: [docs/VISAO.md](docs/VISAO.md) (in Portu
 - **Test the recovery** with 3 repos before you need it.
 - **Leaving for good** is costly (links, Pages, CI, deploys). What really removes the dependency is putting a **custom domain** in front of your pages.
 
+## How much it costs
+
+The guide is free, and the basics work with free software and the free plans from GitHub and GitLab, without using any AI. You need a drive with enough space. You only pay if you want to rent a server (VPS) for the off-site copy or a bigger plan: check the price on the official site.
+
+- **🧠 AI:** No step uses AI. You don't need an AI subscription, and you won't use up any plan limits.
+- **⚙️ Software, no AI:** git and the daily routine run on your computer: they create the mirror, take the daily snapshot, and clean up old snapshots. They don't use AI.
+- **🔌 External service:** GitHub (lists and downloads your repos) and GitLab (receives the copy). The free plan on both is enough, with size limits. The VPS is optional and paid.
+
 ## The process, from start to finish
 
 | # | Step | Main command | Who does it |

@@ -22,6 +22,14 @@ La visión completa, en texto corrido: [docs/VISAO.md](docs/VISAO.md) (en portug
 - **Prueba la restauración** con 3 repos antes de necesitarla.
 - **Migrar definitivamente** cuesta caro (enlaces, Pages, CI, deploy). Lo que realmente te quita la dependencia es un **dominio propio** delante de las páginas.
 
+## Cuánto cuesta
+
+La guía es gratuita y lo básico funciona con programas libres y los planes gratis de GitHub y de GitLab, sin gastar IA. Necesitas tener un disco con espacio. Solo pagas si quieres alquilar un servidor (VPS) para la copia fuera de casa o un plan más grande: consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Ningún paso usa IA. No necesitas una suscripción de IA ni gastas el límite de tu plan.
+- **⚙️ Programa, sin IA:** git y la rutina diaria se ejecutan en tu computadora: hacen el espejo, la foto del día y la limpieza de las fotos antiguas. No gastan IA.
+- **🔌 Servicio externo:** GitHub (lista y descarga los repos) y GitLab (recibe la copia). El plan gratis de ambos alcanza, con límites de tamaño. La VPS es opcional y de pago.
+
 ## El proceso, de principio a fin
 
 | # | Paso | Comando principal | Quién lo hace |

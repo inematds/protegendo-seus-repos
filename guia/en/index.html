@@ -156,7 +156,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In short</span>
+  <span class="kicker chip">What this guide is for</span>
   <p>This guide is for anyone who stores code on GitHub (or a similar service) and wants to be ready in case their account is locked or hacked. It explains why copying everything to another account on the same service offers little protection, then lays out a three-layer plan: a copy with another company, dated snapshots on a drive you own, and, if you want, your own server. It includes the git commands for each step, free plan limits, and what would change if you left GitHub for good. You don't need to install anything to read it: this is the overview and method, ready for you to put into practice.</p>
 </div></section>
 
@@ -224,6 +224,29 @@
     <div class="layer opt"><div class="n">3</div><div><h3>Forgejo on a VPS (optional)</h3><p>Your own "GitHub" on a rented server. No company can lock it out. It needs maintenance, so make it your third copy, not your only one. Installation (binary or Docker): <a href="https://forgejo.org/docs/latest/admin/installation/" target="_blank" rel="noopener">forgejo.org/docs</a>; after that, sending code works just like with GitLab—the address is the only thing that changes.</p></div></div>
   </div>
 </div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide is free, and the basics work with free software and the free plans from GitHub and GitLab, without using any AI. You need a drive with enough space. You only pay if you want to rent a server (VPS) for the off-site copy or a bigger plan: check the price on the official site.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>No step uses AI. You don't need an AI subscription, and you won't use up any plan limits.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>git and the daily routine run on your computer: they create the mirror, take the daily snapshot, and clean up old snapshots. They don't use AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>GitHub (lists and downloads your repos) and GitLab (receives the copy). The free plan on both is enough, with size limits. The VPS is optional and paid.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Secure your account, create the backup account on GitLab, and generate the tokens</td><td data-l="Who does it">🙋 You</td><td data-l="What it uses">free</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">List and download your repos from GitHub</td><td data-l="Who does it">🔌 GitHub, through gh and git</td><td data-l="What it uses">free</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Create the daily snapshot on your drive and delete the old ones</td><td data-l="Who does it">⚙️ git and the daily routine</td><td data-l="What it uses">nothing, just disk space</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Send the copy to GitLab</td><td data-l="Who does it">🔌 GitLab, through git</td><td data-l="What it uses">free up to 10 GiB per project</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Keep a weekly off-site copy (optional VPS)</td><td data-l="Who does it">⚙️ rsync on the VPS</td><td data-l="What it uses">server rental</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Test restoring 3 repos every month</td><td data-l="Who does it">🙋 You</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+</table></div>
+<p class="cu-n">The free plan limits were checked in November 2026 and may change. What drives up the cost is renting the VPS, buying a bigger drive, or wanting branch protection on a private repo on GitHub, which requires a paid plan.</p>
+</div></section>
+
+<!-- SEM-KIT: É só leitura: os comandos e o script da rotina ficam no texto, sem arquivo pronto à parte. -->
 
 <section id="pre"><div class="wrap">
   <span class="chip">Before you start</span>
