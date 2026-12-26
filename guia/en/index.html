@@ -379,6 +379,14 @@ echo "$DIA: $FALHAS falha(s)" &gt;&gt; "$BASE/rotina.log"</pre>
   <div class="alert"><b>What about issues, PRs, and releases?</b> git doesn't include them. To save those too: GitHub lets you export all your account data under <i>Settings → Account → Export account data</i>; <code>gh</code> can save them per repo (<code>gh issue list --state all --json number,title,body,comments &gt; issues.json</code>); and the GitLab importer (<i>New project → Import project → GitHub</i>) brings over a repo's issues and PRs in one go. Note: the importer asks for a GitHub token inside your GitLab account, linking the two accounts; if you use it, do so in a third account, not the backup account.</div>
 </div></section>
 
+<section id="sessoes"><div class="wrap">
+  <h2>Your code is saved. What about your agents' work?</h2>
+  <p>Your conversations with Claude Code and Codex, the memories and the rules you've taught them live in folders on your computer and don't go to GitHub. If the disk fails, that work is lost. The extra layer is a daily copy, on another disk, that doesn't delete what the tool cleans up over time.</p>
+  <p><b>To get started, paste this request into Claude Code or Codex:</b></p>
+  <p><code>Analyze the project github.com/inematds/execucao-longa and set up on this machine the daily backup of sessions to another disk. Before changing anything, tell me what will be copied, and at the end test the restore.</code></p>
+  <p>Caution: a conversation may contain a pasted key or password, so only you should have access to the copy. And a disk in the same machine doesn't protect against loss or theft of the machine.</p>
+</div></section>
+
 <section id="limites"><div class="wrap">
   <span class="chip">Comparison</span>
   <h2>Free plan limits</h2>

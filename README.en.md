@@ -22,6 +22,12 @@ The full overview, in continuous prose: [docs/VISAO.md](docs/VISAO.md) (in Portu
 - **Test the recovery** with 3 repos before you need it.
 - **Leaving for good** is costly (links, Pages, CI, deploys). What really removes the dependency is putting a **custom domain** in front of your pages.
 
+## Extra layer: your agents' work
+
+The code is saved, but Claude Code and Codex sessions, memories and rules stay only on your computer. The script [`backup-sessoes.sh`](https://github.com/inematds/execucao-longa/blob/main/tools/backup-sessoes.sh), from the execucao-longa project, makes a daily copy to another disk, never deletes the mirror and has a restore command. It does not use AI.
+
+Conversations may contain pasted keys: restrict access to the copy. A disk in the same machine does not cover loss of the machine. claude.ai chats are not included.
+
 ## How much it costs
 
 The guide is free, and the basics work with free software and the free plans from GitHub and GitLab, without using any AI. You need a drive with enough space. You only pay if you want to rent a server (VPS) for the off-site copy or a bigger plan: check the price on the official site.
@@ -45,6 +51,7 @@ The guide is free, and the basics work with free software and the free plans fro
 | 9 | First full copy by hand, then the routine on a daily schedule | `/backup/rotina-diaria.sh` + cron `0 3 * * *` | ⚙️ timer |
 | 10 | Weekly off-site copy: the VPS pulls the snapshots (or Forgejo) | on the VPS: `rsync -a usuario@sua-maquina:/backup/fotos/ /backup/fotos/` | ⚙️ timer |
 | 11 | Every month: test restoring 3 randomly picked repos | `ls /backup/espelho \| shuf -n 3` + `git clone --mirror <bundle>` + `git push <url> --all` + `--tags` | 🧠 you |
+| 12 | Copy the agents' sessions to another disk (see the extra layer) | `backup-sessoes.sh` (execucao-longa project) | ⚙️ timer |
 
 ## License
 

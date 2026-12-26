@@ -378,6 +378,14 @@ echo "$DIA: $FALHAS falha(s)" &gt;&gt; "$BASE/rotina.log"</pre>
   <div class="alert"><b>E as issues, PRs e releases?</b> O git não leva. Para guardar também: o GitHub exporta tudo da sua conta em <i>Settings → Account → Export account data</i>; o <code>gh</code> salva por repo (<code>gh issue list --state all --json number,title,body,comments &gt; issues.json</code>); e o importador do GitLab (<i>New project → Import project → GitHub</i>) traz issues e PRs de um repo de uma vez. Atenção: o importador pede um token do GitHub dentro da conta do GitLab, o que liga as duas contas; se for usar, faça numa terceira conta, não na de backup.</div>
 </div></section>
 
+<section id="sessoes"><div class="wrap">
+  <h2>Seu código está salvo. E o trabalho dos seus agentes?</h2>
+  <p>As conversas com o Claude Code e o Codex, as memórias e as regras que você ensinou ficam em pastas no seu computador e não vão para o GitHub. Se o disco falhar, esse trabalho se perde. A camada extra é uma cópia diária, em outro disco, que não apaga o que a ferramenta limpa com o tempo.</p>
+  <p><b>Para começar, cole este pedido no Claude Code ou no Codex:</b></p>
+  <p><code>Analise o projeto github.com/inematds/execucao-longa e monte nesta máquina o backup diário das sessões em outro disco. Antes de mexer, diga o que será copiado, e no fim teste a restauração.</code></p>
+  <p>Atenção: conversa pode conter chave ou senha colada, então só você deve ter acesso à cópia. E um disco na mesma máquina não protege contra perda ou roubo da máquina.</p>
+</div></section>
+
 <section id="limites"><div class="wrap">
   <span class="chip">Comparação</span>
   <h2>Os limites dos planos grátis</h2>

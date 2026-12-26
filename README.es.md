@@ -22,6 +22,12 @@ La visión completa, en texto corrido: [docs/VISAO.md](docs/VISAO.md) (en portug
 - **Prueba la restauración** con 3 repos antes de necesitarla.
 - **Migrar definitivamente** cuesta caro (enlaces, Pages, CI, deploy). Lo que realmente te quita la dependencia es un **dominio propio** delante de las páginas.
 
+## Capa extra: el trabajo de tus agentes
+
+El código está guardado, pero las sesiones, memorias y reglas de Claude Code y de Codex quedan solo en tu computadora. El script [`backup-sessoes.sh`](https://github.com/inematds/execucao-longa/blob/main/tools/backup-sessoes.sh), del proyecto execucao-longa, hace una copia diaria en otro disco, nunca borra el espejo y tiene un comando de restauración. No usa IA.
+
+Las conversaciones pueden contener claves pegadas: restringe el acceso a la copia. Un disco en la misma máquina no cubre la pérdida de la máquina. Los chats de claude.ai no se incluyen.
+
 ## Cuánto cuesta
 
 La guía es gratuita y lo básico funciona con programas libres y los planes gratis de GitHub y de GitLab, sin gastar IA. Necesitas tener un disco con espacio. Solo pagas si quieres alquilar un servidor (VPS) para la copia fuera de casa o un plan más grande: consulta el precio en el sitio oficial.
@@ -45,6 +51,7 @@ La guía es gratuita y lo básico funciona con programas libres y los planes gra
 | 9 | Primera copia completa a mano; después, la rutina programada cada día | `/backup/rotina-diaria.sh` + cron `0 3 * * *` | ⚙️ timer |
 | 10 | Copia semanal fuera de casa: la VPS descarga las fotos (o Forgejo) | en la VPS: `rsync -a usuario@sua-maquina:/backup/fotos/ /backup/fotos/` | ⚙️ timer |
 | 11 | Cada mes: probar la restauración con 3 repos elegidos al azar | `ls /backup/espelho \| shuf -n 3` + `git clone --mirror <bundle>` + `git push <url> --all` + `--tags` | 🧠 tú |
+| 12 | Copiar las sesiones de los agentes a otro disco (ver la capa extra) | `backup-sessoes.sh` (proyecto execucao-longa) | ⚙️ timer |
 
 ## Licencia
 
